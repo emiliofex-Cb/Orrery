@@ -3,4 +3,4 @@ schema: spec-driven
 context: |
   Stack: Vite 5, three 0.169, @mediapipe/tasks-vision, JavaScript ES modules (sin TypeScript).
   Idioma de la UI y comentarios: español.
-  Despliegue en GitHub Pages con base '/SpaceAppsLinkinSpace/'; sin backend.
+  Despliegue en GitHub Pages con base '/Orrery/'; sin backend.

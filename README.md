@@ -1,4 +1,4 @@
-# SpaceAppsLinkinSpace — Orrery
+# Orrery
 
 Simulación 3D del Sistema Solar (Vite + three.js) con navegación por ratón y por gestos de mano (webcam, MediaPipe en el navegador).
 
@@ -6,7 +6,7 @@ Simulación 3D del Sistema Solar (Vite + three.js) con navegación por ratón y 
 ```bash
 cd orrery-app
 npm install
-npm run dev      # servidor de desarrollo en /SpaceAppsLinkinSpace/
+npm run dev      # servidor de desarrollo en /Orrery/
 npm run build    # build de producción en orrery-app/dist
 npm run preview  # sirve el build
 ```
@@ -44,3 +44,6 @@ Requiere HTTPS o `localhost` para acceder a la cámara.
 
 ## Desarrollo guiado por especificaciones
 Las especificaciones están en `openspec/` (OpenSpec) y el grafo del código se genera con Graphify (`graphify update .`, salida en `graphify-out/`).
+
+## Créditos
+Este proyecto nació como **SpaceAppsLinkinSpace**, nuestro proyecto para el [NASA Space Apps Challenge 2024](https://www.spaceappschallenge.org/), hecho junto con [@aaariasss](https://github.com/aaariasss), [@Xobi22](https://github.com/Xobi22) y [@192345](https://github.com/192345). Repositorio original: [EmilioFex20/SpaceAppsLinkinSpace](https://github.com/EmilioFex20/SpaceAppsLinkinSpace).

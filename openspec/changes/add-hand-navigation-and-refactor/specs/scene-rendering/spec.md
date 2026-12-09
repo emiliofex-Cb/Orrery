@@ -15,5 +15,5 @@ El sistema SHALL iluminar planetas desde el Sol, mostrar los anillos de Saturno 
 - **THEN** el canvas y el aspect de la cámara se actualizan sin deformación
 
 #### Scenario: Build en GitHub Pages
-- **WHEN** se sirve el build bajo /SpaceAppsLinkinSpace/
+- **WHEN** se sirve el build bajo /Orrery/
 - **THEN** texturas, wasm y modelo de MediaPipe cargan sin 404
