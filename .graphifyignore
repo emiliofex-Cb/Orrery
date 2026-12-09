@@ -1,0 +1,8 @@
+node_modules/
+dist/
+textures/
+orrery-app/node_modules/
+orrery-app/dist/
+orrery-app/public/
+orrery-app/api.js
+orrery-app/src/data/asteroids.js
