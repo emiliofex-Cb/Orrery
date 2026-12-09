@@ -12,6 +12,9 @@ npm run preview  # sirve el build
 ```
 `predev`/`prebuild` ejecutan `scripts/setup-mediapipe.mjs`, que copia los WASM de MediaPipe a `public/mediapipe/wasm` y descarga el modelo `gesture_recognizer.task` (requiere internet la primera vez). Todo se sirve desde el propio sitio.
 
+## Deploy
+Cada push a `main` publica la app en GitHub Pages con GitHub Actions ([`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)). También se puede lanzar a mano desde la pestaña **Actions**. En el repo, **Settings → Pages → Source** debe estar en **GitHub Actions**.
+
 ## Datos de NASA/JPL
 Las posiciones son reales: el tiempo simulado es una fecha juliana que arranca en la fecha actual (botón **Hoy** para volver).
 - **Planetas, Luna, galileanas, Titán, planetas enanos y cometas**: elementos osculantes de [JPL Horizons](https://ssd-api.jpl.nasa.gov/doc/horizons.html), cada cuerpo con una serie en el tiempo (1980–2080; lunas 2016–2040).
